@@ -4,4 +4,5 @@ Tutorials and real-life examples will be added here to simplify usage
 ***
 
 # Beginning with Lightserver
-[Setting up play.ini and configuring the server](https://github.com/Mazotis/Lightserver/wiki/Play.ini-in-depth-configuration-and-options)
+*[Setting up the Raspberry Pi / server](https://github.com/Mazotis/Lightserver/wiki/Setting-up-your-Raspberry-PI)
+*[Setting up play.ini and configuring the server](https://github.com/Mazotis/Lightserver/wiki/Play.ini-in-depth-configuration-and-options)
