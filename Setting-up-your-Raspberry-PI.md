@@ -25,7 +25,9 @@ sudo apt install python3-pip
 pip3 install argparse configparser decora-wifi
 ```
 _Note - Requirements may change over time. If you run the project and it complains about X module not found, just execute: pip3 install X._
+
 5. (Optional) If you plan on using HDMI-CEC, double-check that your TV supports it and plug the HDMI cable to an unused slot that is CEC capable. You might also want to turn off the graphics output on the Pi to save energy (will not affect the CEC capability) by doing so: sudo nano /etc/rc.local, then add "/usr/bin/tvservice -o" at the end of the file, then save (ctrl-X). Reboot.
+
 6. Install git then clone the repo
 ```
 sudo apt install git-core git
