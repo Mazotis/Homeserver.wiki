@@ -1,4 +1,4 @@
-# Setting-up the raspberry pi 3
+# Setting up the raspberry pi 3
 ## Why the Pi?
 _Note - this project has been tested with the RPi3, which already bundles everything to receive and send commands to the devices. Nevertheless, it should work on virtually any computer/microcomputer that supports python3_
 
@@ -17,7 +17,7 @@ If you can control a device using either:
 ```
 sudo apt update 
 sudo apt dist-upgrade 
-_Then install python pip_
+Then install python pip:
 sudo apt install python3-pip
 ```
 4. Pip install the project requirements.
@@ -29,7 +29,7 @@ _Note - Requirements may change over time. If you run the project and it complai
 6. Install git then clone the repo
 ```
 sudo apt install git-core git
-_Go to the destination folder, or "cd" and enter to clone to the home folder_
+Go to the destination folder, or "cd" and enter to clone to the home folder.
 git clone https://github.com/Mazotis/Lightserver
 ```
 7. Test the server (Note - will most likely not start before you [Configure the play.ini file](https://github.com/Mazotis/Lightserver/wiki/Play.ini-in-depth-configuration-and-options))
