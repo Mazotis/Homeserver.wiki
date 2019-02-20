@@ -64,6 +64,7 @@ all_on = 1,1,1,1
 ```
 * This helps to simplify commands. If you want, for example, to open device0, close device1, turn device2 to 50% intensity, set device3 to green (0000FF00 in ARGB format) and ignore device4, you could create the preset with a name of your liking.
 * This gives: kodi-play-preset = 1,0,50,0000FF00,-1
+* TIP - You can add delays for specific devices by adding a d## suffix, where ## is the time in seconds to delay state change. If you wish, for example, to leave a light open for 60 seconds before turning off: kodi-play-preset = 0d60,0,50,0000FF00,-1
 
 ### DEVICE configurables
 Configure every tracked devices. The tweakable variables are device-specific, so check below for info on how to adjust every available device up to now.
