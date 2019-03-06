@@ -9,3 +9,4 @@ Tutorials and real-life examples will be added here to simplify usage
 [Setting up play.ini and configuring the server](https://github.com/Mazotis/Lightserver/wiki/Play.ini-in-depth-configuration-and-options)
 
 # Advanced devices setup
+[Linking wifi devices (esp8266, arduinos...) to Lightserver](https://github.com/Mazotis/Lightserver/wiki/Connecting-a-Arduino-ESP8266-other-devices-via-TCP-socket)
