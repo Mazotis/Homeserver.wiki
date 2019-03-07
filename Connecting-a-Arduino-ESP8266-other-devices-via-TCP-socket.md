@@ -29,15 +29,15 @@ void sendTCP(String packetSize, String commandtorun) {
      delay(100);
      client.print(commandtorun);
 
-     Serial.println("Command sent ... ");
+     Serial.println("Command sent");
   } else {
-     Serial.println("connection failed ... ");
+     Serial.println("Connection failed");
   }
 
   if (!client.connected())
   {
      Serial.println();
-     Serial.println("disconnecting ... ");
+     Serial.println("Disconnecting");
      client.stop();
   }  
 }
