@@ -18,11 +18,16 @@ JOURNAL_DIR = /some/dir
 EVENT_HOUR = 18:00
 ; Get this code from https:/weather.com/weather/today/l/(THIS IS THE CODE), when searching for your city.
 EVENT_LOCALIZATION = 
+; Hour of day to start accepting TCP socket-based requests, in hh:mm format 
+TCP_START_HOUR = 18:00
+; Hour of day to start refusing TCP socket-based requests, in hh:mm format 
+TCP_END_HOUR = 23:30
 ```
 * You must set your RPi3 to a static local lan address. See your router manual for info on how to do this. 
 * Set the HOST variable to the desired local lan address and choose a random PORT number.
 * If required, you can log (for debugging purposes) to a file using JOURNALING = True and by providing a JOURNAL_DIR location for the log file. If not required, set it to False.
 * EVENT_HOUR sets the minimal time of day to begin light changes, in HH:mm format. Since this time might change depending on sunset times during the year, you may also set EVENT_HOUR to auto and provide a EVENT_LOCALIZATION code. This is the code found in the URL when going to the weather.com website.
+* TCP_(END/START)_HOUR sets the min/max hours to start a TCP device action. This is useful if, for example, your arduino/ESP8266 runs constantly during the day but should not execute any action before a given time.
 
 ### DETECTOR configurables
 Controls how the IP-pinging "detector" server behaves
@@ -35,8 +40,35 @@ TRACKED_IPS = 192.168.1.60,192.168.1.70
 MAX_STATE_LEVEL = 2
 ; Ping frequency in seconds
 PING_FREQ_SEC = 10
+; Enables connection to a FIND3 Docker server (True/False)
+FIND3_SERVER_ENABLE = True
+; The FIND3 server address:port
+FIND3_SERVER_URL = raspberrypi:8005
+; The FIND3 given family name
+FIND3_FAMILY_NAME = my-family
+; The tracked devices, comma separated. They should correspond to the TRACKED_IPS list (first device correspond to first
+; tracked IP, second device to second IP...). Devices that are not tracked by FIND3 should be named with a "_".
+FIND3_TRACKED_DEVICES = _,my-device2
+; Hours of day to start/stop device pinging, to allow mobile going to sleep or prevent unwanted actions.
+START_HOUR = 06:00
+END_HOUR = 23:00
 ```
 * You need to provide more static lan IPs for the devices you wish to track, in the TRACKED_IPS variable (comma-separated). This is useful to track whether someone is home or not, by pinging everyone's mobile phone on the LAN, for example, and triggering a light change when they arrive.
+* You can also use FIND3 to track your mobile devices (and thus you!) inside your home. See wiki for details. (START/END)_HOUR works the same way as the TCP requests (see upper paragraph)
+
+```
+[FIND3-PRESETS]
+; FIND3 actions to run on device localized/exited room.
+; Listed as: "LocationName = playclient-command-to-run"
+; Or, if left room: "LocationName-off = playclient-command-to-run" 
+livingroom = ./playclient.py --on --priority 2 --group living --subgroup lights
+livingroom-off = ./playclient.py --off --notime --priority 3 --group living --subgroup lights
+
+[TCP-PRESETS]
+livingon = ./playclient.py --on --priority 1 --group livingroom --subgroup lights
+livingoff = ./playclient.py --off --priority 1 --group livingroom --subgroup lights
+```
+* See specific wiki pages for info on these. These are preset commands for FIND3 requests and TCP socket requests. You may have as many as you want, and any name that you want. They can run any bash executable - or in this case playclient requests.
 
 ### IFTTT configurables
 Controls how the IFTTT webhook server behaves
