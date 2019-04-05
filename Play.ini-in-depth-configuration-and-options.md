@@ -175,3 +175,14 @@ DESCRIPTION = Some description
 GROUP = livingroom
 SUBGROUP = tv
 ```
+
+And all devices can accept the FORCEOFF and SKIPTIME options.
+* FORCEOFF: (default=True) Always send a OFF request, even if the device state is already set to OFF. This is useful in cases where the device state cannot be known for certain, so since these devices should be usually off during the day, force the off request changes. It may be useful to set this to FALSE for toggleable device (such as some IR devices with a power button) since both ON and OFF requests are the same.
+* SKIPTIME: (default=False) Skips the time check for this device. Useful for devices that do not depend on the ambient lighting conditions (ie. everything but lights usually) and that are used anytime during the day. 
+
+```
+[DEVICE6]
+...
+FORCEOFF = True
+SKIPTIME = False
+```
