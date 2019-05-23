@@ -10,7 +10,7 @@ You may configure a specific playclient request upon receiving a command from an
 Your device must send two strings (delayed by about 100ms to prevent bugs) to the Lightserver HOST and PORT (as defined in the SERVER section of play.ini). The first string is the length of the second string, padded to 4 characters. The second string is "tcp" + the request name (of your choice) as defined in the TCP-PRESETS section of play.ini. For example, you may have this section in play.ini:
 ```
 [TCP-PRESETS]
-livingon = ./playclient.py --on --priority 1 --group livingroom --subgroup lights
+livingon = ./playclient.py --on --priority 1 --group livingroom lights
 ```
 So, upon receiving the livingon request (tcplivingon to be exact), the command "./playclient.py --on --priority 1 --group livingroom --subgroup lights" will run - which will in this case allow all living room lights to be turned on.
 
