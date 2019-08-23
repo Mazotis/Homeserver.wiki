@@ -96,7 +96,8 @@ all_on = 1,1,1,1
 ```
 * This helps to simplify commands. If you want, for example, to open device0, close device1, turn device2 to 50% intensity, set device3 to green (0000FF00 in ARGB format) and ignore device4, you could create the preset with a name of your liking.
 * This gives: kodi-play-preset = 1,0,50,0000FF00,-1
-* TIP - You can add delays for specific devices by adding a d## suffix, where ## is the time in seconds to delay state change. If you wish, for example, to leave a light open for 60 seconds before turning off: kodi-play-preset = 0d60,0,50,0000FF00,-1
+* TIP - You can add delays for specific devices by adding a del## suffix, where ## is the time in seconds to delay state change. If you wish, for example, to leave a light open for 60 seconds before turning off: kodi-play-preset = 0d60,0,50,0000FF00,-1. This sends the request for state 0 after 60 seconds.
+* TIP - You can set a device to a specific state for a given # of seconds using the for## suffix. If you want to start, for example, a milight light for 40 seconds then turn it off, you could send the command ./playclient.py --milight 1for40.
 
 ### DEVICE configurables
 Configure every tracked devices. The tweakable variables are device-specific, so check below for info on how to adjust every available device up to now.
