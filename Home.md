@@ -3,7 +3,7 @@ Tutorials and real-life examples will be added here to simplify usage
 
 ***
 
-# Beginning with Lightserver
+# Beginning with Homeserver
 [Setting up the Raspberry Pi / server](https://github.com/Mazotis/Homeserver/wiki/Setting-up-your-Raspberry-PI)
 
 [Setting up play.ini and configuring the server](https://github.com/Mazotis/Homeserver/wiki/Play.ini-in-depth-configuration-and-options)
