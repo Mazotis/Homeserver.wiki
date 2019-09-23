@@ -1,12 +1,12 @@
-Welcome to the Lightserver wiki!
+Welcome to the Homeserver wiki!
 Tutorials and real-life examples will be added here to simplify usage
 
 ***
 
 # Beginning with Lightserver
-[Setting up the Raspberry Pi / server](https://github.com/Mazotis/Lightserver/wiki/Setting-up-your-Raspberry-PI)
+[Setting up the Raspberry Pi / server](https://github.com/Mazotis/Homeserver/wiki/Setting-up-your-Raspberry-PI)
 
-[Setting up play.ini and configuring the server](https://github.com/Mazotis/Lightserver/wiki/Play.ini-in-depth-configuration-and-options)
+[Setting up play.ini and configuring the server](https://github.com/Mazotis/Homeserver/wiki/Play.ini-in-depth-configuration-and-options)
 
 # Advanced devices setup
-[Linking wifi devices (esp8266, arduinos...) to Lightserver](https://github.com/Mazotis/Lightserver/wiki/Connecting-a-Arduino-ESP8266-other-devices-via-TCP-socket)
+[Linking wifi devices (esp8266, arduinos...) to Homeserver](https://github.com/Mazotis/Homeserver/wiki/Connecting-a-Arduino-ESP8266-other-devices-via-TCP-socket)
