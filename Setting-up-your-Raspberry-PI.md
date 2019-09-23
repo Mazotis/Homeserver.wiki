@@ -35,19 +35,19 @@ Go to the destination folder, or "cd" and enter to clone to the home folder.
 git clone https://github.com/Mazotis/Lightserver
 ```
 
-7. Test the server (Note - will most likely not start before you [Configure the play.ini file](https://github.com/Mazotis/Lightserver/wiki/Play.ini-in-depth-configuration-and-options))
+7. Test the server (Note - will most likely not start before you [Configure the play.ini file](https://github.com/Mazotis/Homeserver/wiki/Play.ini-in-depth-configuration-and-options))
 ```
-cd Lightserver
-sudo chmod +x ./play.py
-sudo chmod +x ./playclient.py
-./play.py --server
+cd Homeserver
+sudo chmod +x ./home.py
+sudo chmod +x ./homeclient.py
+./home.py --server
 ```
 
 8. When everything works, run the server automatically at boot.
 ```
-sudo cp playserver.service /etc/systemd/system
-sudo systemctl enable playserver
-sudo systemctl start playserver
+sudo cp homeserver.service /etc/systemd/system
+sudo systemctl enable homeserver
+sudo systemctl start homeserver
 Then double-check that everything works okay:
-sudo systemctl status playserver
+sudo systemctl status homeserver
 ```
