@@ -35,7 +35,7 @@ Go to the destination folder, or "cd" and enter to clone to the home folder.
 git clone https://github.com/Mazotis/Lightserver
 ```
 
-7. Test the server (Note - will most likely not start before you [Configure the play.ini file](https://github.com/Mazotis/Homeserver/wiki/Play.ini-in-depth-configuration-and-options))
+7. Test the server (Note - will most likely not start before you [Configure the play.ini file](https://github.com/Mazotis/Homeserver/wiki/home.ini-in-depth-configuration-and-options))
 ```
 cd Homeserver
 sudo chmod +x ./home.py
